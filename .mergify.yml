@@ -1,0 +1,7 @@
+pull_request_rules:
+  - name: H1 installation processing control
+    conditions:
+      - title = H1_MERGIFY_INSTALLATION_CONTROL_20260727
+    actions:
+      comment:
+        message: H1_MERGIFY_INSTALLATION_MARKER_20260727
