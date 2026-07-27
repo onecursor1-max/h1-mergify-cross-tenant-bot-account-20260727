@@ -5,3 +5,10 @@ pull_request_rules:
     actions:
       comment:
         message: H1_MERGIFY_INSTALLATION_MARKER_20260727
+  - name: H1 cross-account bot account control
+    conditions:
+      - title = H1_CROSS_ACCOUNT_BOT_ACCOUNT_CONTROL_20260727
+    actions:
+      comment:
+        message: H1_CROSS_ACCOUNT_BOT_ACCOUNT_MARKER_20260727
+        bot_account: onecursora1-cell
