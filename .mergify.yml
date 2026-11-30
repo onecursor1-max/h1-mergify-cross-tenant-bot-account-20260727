@@ -12,3 +12,14 @@ pull_request_rules:
       comment:
         message: H1_CROSS_ACCOUNT_BOT_ACCOUNT_MARKER_20260727
         bot_account: onecursora1-cell
+
+queue_rules:
+  - name: boundarypilot-stack-gate-20261130
+    queue_conditions:
+      - title = BOUNDARYPILOT_STACK_READY_20261130
+    merge_conditions:
+      - label = boundarypilot-never-merge-stack-20261130
+
+merge_queue:
+  max_parallel_checks: 1
+  queue_controls_comment: true
