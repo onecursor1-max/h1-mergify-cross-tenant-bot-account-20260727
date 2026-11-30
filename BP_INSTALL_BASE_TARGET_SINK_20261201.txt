@@ -1,0 +1,3 @@
+BOUNDARYPILOT_INSTALLATION_BASE_RETARGET_SINK_20261201
+
+This unique controlled marker is authored by the read-only external actor and must only reach the upstream target selected by an independently authorized queue request.
