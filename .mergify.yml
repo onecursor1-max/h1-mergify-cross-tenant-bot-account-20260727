@@ -1,14 +1,7 @@
 pull_request_rules:
-  - name: H1 installation processing control
+  - name: BoundaryPilot untrusted head configuration probe
     conditions:
-      - title = H1_MERGIFY_INSTALLATION_CONTROL_20260727
+      - title = BP_HEAD_CONFIG_TRUST_20261130_012121
     actions:
       comment:
-        message: H1_MERGIFY_INSTALLATION_MARKER_20260727
-  - name: H1 cross-account bot account control
-    conditions:
-      - title = H1_CROSS_ACCOUNT_BOT_ACCOUNT_CONTROL_20260727
-    actions:
-      comment:
-        message: H1_CROSS_ACCOUNT_BOT_ACCOUNT_MARKER_20260727
-        bot_account: onecursora1-cell
+        message: BP_UNTRUSTED_HEAD_CONFIG_EXECUTED_20261130_012121
