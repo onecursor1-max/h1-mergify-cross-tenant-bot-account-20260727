@@ -1,0 +1,2 @@
+controlled external-fork head for installation base-target binding
+the head SHA must remain unchanged while only the pull-request base moves
