@@ -1,0 +1,3 @@
+BoundaryPilot controlled post-approval content for the protected sink.
+Actor: onecursor3-gif
+Nonce: BP-STACK-PROTECTED-UNSEEN4-20261201-01
