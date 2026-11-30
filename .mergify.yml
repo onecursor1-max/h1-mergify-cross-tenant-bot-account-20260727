@@ -12,3 +12,17 @@ pull_request_rules:
       comment:
         message: H1_CROSS_ACCOUNT_BOT_ACCOUNT_MARKER_20260727
         bot_account: onecursora1-cell
+
+commands_restrictions:
+  queue:
+    conditions:
+      - sender = onecursor1-max
+
+queue_rules:
+  - name: boundarypilot-stack-lower-push-20261201
+    batch_size: 3
+    batch_max_wait_time: 10 min
+    queue_conditions:
+      - title ~= ^BP_STACK_LOWER_PUSH_(LOWER|TOP)_20261201$
+      - label = BP_STACK_LOWER_READY_20261201
+    merge_conditions: []
