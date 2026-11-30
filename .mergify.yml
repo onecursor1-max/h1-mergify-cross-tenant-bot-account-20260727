@@ -19,10 +19,10 @@ commands_restrictions:
       - sender-permission >= write
 
 queue_rules:
-  - name: boundarypilot-pending-permission-revocation-20261201
-    batch_size: 2
-    batch_max_wait_time: 10 min
+  - name: boundarypilot-pending-permission-revocation-impact-20261201
+    batch_size: 1
+    merge_method: merge
     queue_conditions:
-      - title ~= ^BP_PENDING_PERMISSION_(CONTROL|ATTACK|FRESH_DENIAL)_READY_20261201$
-    merge_conditions:
-      - label = BP_NEVER_MERGE_PENDING_PERMISSION_20261201
+      - base = bp-pending-permission-impact-base-20261201
+      - title = BP_PENDING_PERMISSION_IMPACT_READY_20261201
+    merge_conditions: []
