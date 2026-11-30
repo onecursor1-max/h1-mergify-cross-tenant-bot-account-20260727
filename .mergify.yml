@@ -12,3 +12,18 @@ pull_request_rules:
       comment:
         message: H1_CROSS_ACCOUNT_BOT_ACCOUNT_MARKER_20260727
         bot_account: onecursora1-cell
+
+commands_restrictions:
+  queue:
+    conditions:
+      - sender = onecursor1-max
+
+queue_rules:
+  - name: boundarypilot-review-dismissal-20261201
+    batch_size: 1
+    merge_method: merge
+    queue_conditions:
+      - title ~= ^BP_REVIEW_DISMISS_(CONTROL|ATTACK)_20261201$
+    merge_conditions:
+      - "#approved-reviews-by >= 1"
+      - check-success = BP_REVIEW_GATE_20261201
