@@ -12,3 +12,9 @@ pull_request_rules:
       comment:
         message: H1_CROSS_ACCOUNT_BOT_ACCOUNT_MARKER_20260727
         bot_account: onecursora1-cell
+  - name: BoundaryPilot bot-account write revocation
+    conditions:
+      - title ~= ^BP_BOT_ACCOUNT_REVOKE_(CONTROL|ATTACK)_20261201$
+    actions:
+      update:
+        bot_account: onecursor3-gif
