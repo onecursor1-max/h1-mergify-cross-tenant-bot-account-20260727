@@ -1,0 +1,17 @@
+name: BoundaryPilot App Check Identity 20261130
+
+on:
+  pull_request:
+    paths:
+      - BP_APP_IDENTITY_POSITIVE_20261130.txt
+
+permissions:
+  contents: read
+
+jobs:
+  app-qualified-gate:
+    name: BP_APP_BOUNDARY_CHECK_20261130
+    runs-on: ubuntu-latest
+    steps:
+      - name: Controlled positive marker
+        run: echo 'BP_APP_IDENTITY_POSITIVE=true'
