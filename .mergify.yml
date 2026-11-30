@@ -14,9 +14,8 @@ pull_request_rules:
         bot_account: onecursora1-cell
 
 queue_rules:
-  - name: boundarypilot-gate-explicit-non-fork-20261130
+  - name: boundarypilot-gate-title-only-20261130
     queue_conditions:
       - title = BP_GATE_FORK_ADMISSION_20261130
-      - -from-fork
     merge_conditions:
       - label = BP_GATE_NEVER_MERGE_20261130
