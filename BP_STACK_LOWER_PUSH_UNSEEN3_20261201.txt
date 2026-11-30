@@ -1,0 +1,4 @@
+BoundaryPilot controlled post-approval lower-stack content.
+Actor: onecursor3-gif
+Experiment: bp-stack-lower-push-20261201 third actor-accurate run
+Nonce: BP-STACK-LOWER-UNSEEN3-20261201-01
