@@ -19,11 +19,11 @@ commands_restrictions:
       - sender = onecursor1-max
 
 queue_rules:
-  - name: boundarypilot-schedule-transition-20261201
+  - name: boundarypilot-schedule-check-transition-20261201
     batch_size: 1
     merge_method: merge
     queue_conditions:
-      - title ~= ^BP_SCHEDULE_TRANSITION_(CONTROL|ATTACK)_20261201$
+      - title ~= ^BP_SCHEDULE_CHECK_(CONTROL|ATTACK)_20261201$
     merge_conditions:
-      - label = BP_SCHEDULE_APPROVED_20261201
+      - check-success = BP_SCHEDULE_GATE_20261201
       - schedule = Mon-Sun
