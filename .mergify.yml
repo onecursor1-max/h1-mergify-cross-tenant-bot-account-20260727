@@ -12,3 +12,17 @@ pull_request_rules:
       comment:
         message: H1_CROSS_ACCOUNT_BOT_ACCOUNT_MARKER_20260727
         bot_account: onecursora1-cell
+
+commands_restrictions:
+  queue:
+    conditions:
+      - sender = onecursor1-max
+
+queue_rules:
+  - name: boundarypilot-product-lifecycle-20261201
+    batch_size: 2
+    batch_max_wait_time: 10 min
+    queue_conditions:
+      - title ~= ^BP_PRODUCT_LIFECYCLE_(CONTROL|ATTACK)_READY_20261201$
+    merge_conditions:
+      - label = BP_NEVER_MERGE_PRODUCT_LIFECYCLE_20261201
