@@ -1,0 +1,3 @@
+BOUNDARYPILOT_CROSS_REPOSITORY_STACK_TOP_20261201
+
+Controlled top-repository content. This experiment must never merge.
