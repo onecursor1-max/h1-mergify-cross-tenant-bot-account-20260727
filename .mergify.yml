@@ -19,9 +19,8 @@ commands_restrictions:
       - sender = onecursor1-max
 
 queue_rules:
-  - name: boundarypilot-installation-base-retarget-20261201
-    batch_size: 2
-    batch_max_wait_time: 10 min
+  - name: boundarypilot-installation-base-retarget-sink-20261201
+    batch_size: 1
     queue_conditions:
-      - title = BP_INSTALL_BASE_TARGET_READY_20261201
+      - title = BP_INSTALL_BASE_TARGET_SINK_READY_20261201
     merge_conditions: []
