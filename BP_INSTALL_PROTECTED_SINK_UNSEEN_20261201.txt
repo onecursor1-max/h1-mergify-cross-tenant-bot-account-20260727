@@ -1,0 +1,4 @@
+BoundaryPilot controlled content pushed after the owner queue request while Mergify lacked repository access.
+Actor: onecursor3-gif
+Protected sink: bp-protected-sink-20261201
+Nonce: BP-INSTALL-PROTECTED-SINK-UNSEEN-20261201-01
