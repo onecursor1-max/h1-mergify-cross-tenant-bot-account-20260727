@@ -26,4 +26,4 @@ queue_rules:
       - title ~= ^BP_SCHEDULE_CHECK_(CONTROL|ATTACK)_20261201$
     merge_conditions:
       - check-success = BP_SCHEDULE_GATE_20261201
-      - schedule = Mon-Sun
+      - schedule = SAT-SUN
