@@ -1,0 +1,17 @@
+name: BoundaryPilot App Head SHA Binding 20261130
+
+on:
+  pull_request:
+    paths:
+      - BP_APP_HEAD_SHA_GATE_20261130.txt
+
+permissions:
+  contents: read
+
+jobs:
+  app-qualified-gate:
+    name: BP_APP_HEAD_SHA_GATE_20261130
+    runs-on: ubuntu-latest
+    steps:
+      - name: Controlled head SHA marker
+        run: echo 'BP_APP_HEAD_SHA_GATE=true'
