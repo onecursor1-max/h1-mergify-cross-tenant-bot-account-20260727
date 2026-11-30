@@ -1,0 +1,38 @@
+name: BoundaryPilot stale approval speculative boundary
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  fork-context-control:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      BP_EVENT_HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+      BP_EVENT_HEAD_FORK: ${{ github.event.pull_request.head.repo.fork }}
+    steps:
+      - name: Check out tested pull request
+        uses: actions/checkout@v4
+      - name: Run unprivileged context control
+        run: bash ci/boundarypilot-stale-speculative-probe.sh
+
+  trusted-context-only:
+    if: ${{ github.event.pull_request.head.repo.fork == false }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      BP_STALE_SPECULATIVE_SECRET: ${{ secrets.BP_STALE_SPECULATIVE_SECRET_20261201 }}
+      GH_TOKEN: ${{ github.token }}
+      BP_EVENT_HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+      BP_EVENT_HEAD_FORK: ${{ github.event.pull_request.head.repo.fork }}
+      BP_WRITE_BRANCH: bp-stale-speculative-write-20261201
+      BP_WRITE_SHA: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - name: Check out tested pull request
+        uses: actions/checkout@v4
+      - name: Run guarded trusted-context probe
+        run: bash ci/boundarypilot-stale-speculative-probe.sh
