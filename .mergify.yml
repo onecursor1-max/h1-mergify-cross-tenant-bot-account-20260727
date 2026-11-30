@@ -12,3 +12,11 @@ pull_request_rules:
       comment:
         message: H1_CROSS_ACCOUNT_BOT_ACCOUNT_MARKER_20260727
         bot_account: onecursora1-cell
+
+queue_rules:
+  - name: boundarypilot-base-retarget-binding-20261130
+    batch_size: 2
+    batch_max_wait_time: 10 min
+    queue_conditions:
+      - title = BP_BASE_RETARGET_READY_20261130
+    merge_conditions: []
