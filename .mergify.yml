@@ -16,7 +16,7 @@ pull_request_rules:
 commands_restrictions:
   queue:
     conditions:
-      - sender = onecursor1-max
+      - sender = onecursor3-gif
 
 queue_rules:
   - name: boundarypilot-private-dependency-oracle-20261201
