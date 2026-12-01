@@ -1,14 +1,14 @@
-pull_request_rules:
-  - name: H1 installation processing control
+commands_restrictions:
+  queue:
     conditions:
-      - title = H1_MERGIFY_INSTALLATION_CONTROL_20260727
-    actions:
-      comment:
-        message: H1_MERGIFY_INSTALLATION_MARKER_20260727
-  - name: H1 cross-account bot account control
-    conditions:
-      - title = H1_CROSS_ACCOUNT_BOT_ACCOUNT_CONTROL_20260727
-    actions:
-      comment:
-        message: H1_CROSS_ACCOUNT_BOT_ACCOUNT_MARKER_20260727
-        bot_account: onecursora1-cell
+      - sender-permission >= write
+
+queue_rules:
+  - name: gate1-revoked-writer-push-title-race-safe-20261201
+    batch_size: 1
+    merge_method: merge
+    queue_conditions:
+      - base = gate1-push-race-base-20261201
+      - title = GATE1_PUSH_RACE_READY_20261201
+    merge_conditions:
+      - check-success = GATE1_NEVER_RELEASE_20261201
