@@ -1,1 +1,2 @@
+GATE1 replacement head pushed after write revocation.
 GATE1 initial head approved by the pending queue requester.
