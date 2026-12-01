@@ -1,0 +1,1 @@
+Controlled Mergify private dependency oracle probe: PRIVATE_OPEN
